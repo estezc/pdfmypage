@@ -1,27 +1,111 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PDF My Page</title>
-  <link rel="icon" href="icon128.png">
-  <style>
-    :root { color-scheme: light dark; --text: #121521; --muted: #4b5266; --bg: #ffffff; --accent: #b8321f; }
-    @media (prefers-color-scheme: dark) { :root { --text: #eef0f7; --muted: #a9b0c4; --bg: #0b0d14; --accent: #ff9a85; } }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
-    main { max-width: 560px; padding: 40px 20px; text-align: center; }
-    img { width: 96px; height: 96px; }
-    h1 { margin: 12px 0 4px; font-size: 30px; }
-    p { color: var(--muted); margin: 0 0 18px; }
-    a { color: var(--accent); font-weight: 600; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF My Page – Save Any Web Page as PDF in Chrome</title>
+<meta name="description" content="Free Chrome extension that saves any web page as a clean PDF, without ads or pop-ups. Plus PDF tools to merge, split and compress PDFs without uploading them.">
+<link rel="canonical" href="https://estezc.github.io/pdfmypage/">
+<link rel="alternate" hreflang="en" href="https://estezc.github.io/pdfmypage/">
+<link rel="alternate" hreflang="es" href="https://estezc.github.io/pdfmypage/es/">
+<link rel="alternate" hreflang="x-default" href="https://estezc.github.io/pdfmypage/">
+<meta name="theme-color" content="#d93a26">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon128.png">
+<link rel="stylesheet" href="assets/site.css?v=1d082c2c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PDF My Page">
+<meta property="og:title" content="PDF My Page – Save Any Web Page as PDF in Chrome">
+<meta property="og:description" content="Free Chrome extension that saves any web page as a clean PDF, without ads or pop-ups. Plus PDF tools to merge, split and compress PDFs without uploading them.">
+<meta property="og:url" content="https://estezc.github.io/pdfmypage/">
+<meta property="og:image" content="https://estezc.github.io/pdfmypage/assets/en/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PDF My Page","applicationCategory":"BrowserApplication","applicationSubCategory":"Chrome extension","operatingSystem":"Chrome","softwareVersion":"1.0.0","inLanguage":"en","description":"Free Chrome extension that saves any web page as a clean PDF, without ads or pop-ups. Plus PDF tools to merge, split and compress PDFs without uploading them.","featureList":["One click, or Alt+Shift+S","Clean by default","Nothing missing","Pages or one long page","Just the part you want","Many pages at once","Merge PDF","Split PDF","Organize pages","Compress PDF","Page numbers","Watermark","Images to PDF","Protect PDF","Unlock PDF","Files on this page"],"url":"https://estezc.github.io/pdfmypage/","image":"https://estezc.github.io/pdfmypage/assets/en/og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It’s free, with no account and no ads."}},{"@type":"Question","name":"How is it different from Chrome’s own “Save as PDF”?","acceptedAnswer":{"@type":"Answer","text":"Chrome’s print dialog keeps the ads, cookie banners and sticky bars, often misses pictures that load as you scroll and cuts off boxes with their own scroll bar. PDF My Page cleans the page first, loads every picture and unrolls what’s hidden. It can also save the full page as one long PDF or just the part you pick, and it adds bookmarks, file names and PDF tools."}},{"@type":"Question","name":"Why does Chrome say the extension “started debugging this browser”?","acceptedAnswer":{"@type":"Answer","text":"That bar is how Chrome lets extensions use its own PDF printer, the one that keeps text and links real. It is used only on the tab you save, only while the PDF is made, and the bar goes away by itself."}},{"@type":"Question","name":"Are my pages or PDFs uploaded?","acceptedAnswer":{"@type":"Answer","text":"No. Everything is done on your computer: Chrome itself makes the PDFs, and the PDF tools work in your browser, even offline. There is no server."}},{"@type":"Question","name":"Can I select and copy the text in the PDF?","acceptedAnswer":{"@type":"Answer","text":"Yes. Text stays real text you can select, search and copy, links keep working and graphics stay sharp at any zoom."}},{"@type":"Question","name":"Can I save a whole web page as one long PDF?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose “One long page” and the full page goes into a single PDF page with no page breaks, as wide as a laptop, tablet or phone screen."}},{"@type":"Question","name":"Which pages can’t be saved?","acceptedAnswer":{"@type":"Answer","text":"Chrome keeps every extension out of its own pages (settings, new tab, other extensions) and out of the Chrome Web Store. To save files opened from your computer, turn on “Allow access to file URLs” in the extension’s details."}},{"@type":"Question","name":"Does it work in Microsoft Edge?","acceptedAnswer":{"@type":"Answer","text":"Yes. Edge can install extensions from the Chrome Web Store, and PDF My Page works there just as in Chrome."}}]}</script>
 </head>
 <body>
-<main>
-  <img src="icon128.png" alt="">
-  <h1>PDF My Page</h1>
-  <p>Save any web page as a clean PDF, and work on your PDFs without uploading them anywhere. A Chrome extension.</p>
-  <p><a href="privacy/">Privacy policy</a> · <a href="privacy/#es">Política de privacidad</a></p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="32" height="32"><span>PDF My Page</span></a>
+  <nav class="nav" aria-label="Main"><a href="./#features">Features</a><a href="./#tools">PDF tools</a><a href="./#privacy">Privacy</a><a href="./#faq">FAQ</a></nav>
+  <a class="lang" href="es/" hreflang="es" lang="es" title="Español">ES</a>
+  <span class="btn btn-primary btn-sm" aria-disabled="true">Coming soon</span>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="hero-copy">
+    <p class="eyebrow">Web page to PDF · Chrome extension</p>
+    <h1>Save any web page as a clean PDF</h1>
+    <p class="lead">One click turns the page you’re on into a PDF with real text and working links, without ads, cookie banners or pop-ups. Plus PDF tools that never upload your files.</p>
+    <div class="cta-row"><span class="btn btn-light" aria-disabled="true">Coming soon to the Chrome Web Store</span><a class="btn btn-ghost" href="#features">See how it works<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
+    <ul class="trust"><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free</li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No account</li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No ads</li><li><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nothing is uploaded</li></ul>
+  </div>
+  <div class="hero-shot"><img class="shot shot-popup" src="assets/en/popup.webp" width="360" height="600" alt="The PDF My Page popup on a recipe page, with the Save as PDF button and the quick settings" fetchpriority="high" decoding="async"></div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="section-head"><h2>Everything Chrome’s “Save as PDF” is missing</h2><p>Made for articles, receipts, recipes, documentation and anything else worth keeping.</p></div>
+  <div class="grid"><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 19.5h14"/></svg></span><h3>One click, or Alt+Shift+S</h3><p>The PDF lands in your Downloads folder, named after the page. Text stays real text you can search and copy, and links keep working.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5l1.6 4.4L16 9.5l-4.4 1.6L10 15.5l-1.6-4.4L4 9.5l4.4-1.6z"/><path d="M17.5 14l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><h3>Clean by default</h3><p>Ads, cookie banners, chat bubbles and bars that follow you down the page are left out, so nothing repeats on every page.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="9.5" r="1.6"/><path d="M20.5 15.5l-4.5-4.5L6 19.5"/></svg></span><h3>Nothing missing</h3><p>Pictures that only appear as you scroll are loaded first, collapsed sections open, and boxes with their own scroll bar are unrolled.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="3.5" width="12" height="15" rx="1.8"/><path d="M4.5 7v12a2 2 0 0 0 2 2h9"/></svg></span><h3>Pages or one long page</h3><p>A4, Letter and more, or the full page as one long PDF with no page breaks. Margins, scale, header, footer and bookmarks.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5V16a2 2 0 0 0 2 2h13.5"/><path d="M2.5 6H16a2 2 0 0 1 2 2v13.5"/></svg></span><h3>Just the part you want</h3><p>Only the article, your selection or an area you click. Or erase anything you don’t want in the PDF.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l8.5 4.5L12 12.5 3.5 8z"/><path d="M3.5 12l8.5 4.5 8.5-4.5"/><path d="M3.5 16l8.5 4.5 8.5-4.5"/></svg></span><h3>Many pages at once</h3><p>Every tab of a window in one PDF, with a bookmark each, or a PDF per tab. Right-click a link to save the page behind it.</p></article></div>
+</div></section>
+
+<section class="showcase"><div class="wrap">
+  <div class="show">
+    <div class="show-text"><h3>No ads. No cookie banners. No pop-ups.</h3><p>Sticky bars, chat bubbles and lazy pictures are dealt with before printing, and the page is put back exactly as it was afterwards.</p><p>Chrome makes the PDF with its own printer, so it isn’t a screenshot: graphics stay sharp at any zoom.</p></div>
+    <div class="compare">
+      <figure><figcaption>The web page</figcaption><img class="shot shot-page" src="assets/en/page.webp" width="1280" height="800" alt="A recipe page with an advert, a cookie banner and a chat bubble" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Your PDF</figcaption><img class="shot shot-pdf" src="assets/en/pdf.webp" width="794" height="497" alt="The same recipe as a PDF, with only the article" loading="lazy" decoding="async"></figure>
+    </div>
+  </div>
+  <div class="show">
+    <div class="show-text"><h3>See your PDF before you save it</h3><p>The preview shows the PDF exactly as it will be saved, next to every setting: paper size, margins, scale, header and footer, bookmarks.</p><p>Each change shows up in seconds, and one click makes those settings your new defaults.</p></div>
+    <img class="shot shot-preview" src="assets/en/preview.webp" width="1440" height="900" alt="The preview page with the settings on the left and the PDF on the right" loading="lazy" decoding="async">
+  </div>
+  <div class="show">
+    <div class="show-text"><h3>Save just the part you want</h3><p>Click a section to keep only that; ↑ and ↓ make your choice wider or narrower.</p><p>Or switch to erase and click anything you want left out of the PDF. Ctrl+Z undoes it.</p></div>
+    <img class="shot shot-pick" src="assets/en/pick.webp" width="1280" height="800" alt="The ingredients list of a recipe, picked on the page, with the Save PDF button" loading="lazy" decoding="async">
+  </div>
+</div></section>
+
+<section id="tools" class="privacy"><div class="wrap">
+  <div class="section-head"><h2>PDF tools that never upload your files</h2><p>Online PDF sites upload your documents to their servers. These work right here in your browser, even offline.</p></div>
+  <div class="grid tools-grid"><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v4a4 4 0 0 0 4 4h4a4 4 0 0 1 4 4v5"/><path d="M18 3.5v4a4 4 0 0 1-4 4"/><path d="M15 17.5l3 3 3-3"/></svg></span><h3>Merge PDF</h3><p>Join several PDFs into one, in the order you choose, with a bookmark for each.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6.5" r="2.5"/><circle cx="6" cy="17.5" r="2.5"/><path d="M8.2 7.8L20 17M8.2 16.2L20 7M13 12h.01"/></svg></span><h3>Split PDF</h3><p>Extract pages, or split by ranges, every N pages or every page.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="6.5" height="8" rx="1.4"/><rect x="13.5" y="3.5" width="6.5" height="8" rx="1.4"/><rect x="4" y="13.5" width="6.5" height="7" rx="1.4"/><path d="M16.8 14v6M13.8 17h6"/></svg></span><h3>Organize pages</h3><p>Reorder by dragging, rotate, duplicate or delete pages.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></span><h3>Compress PDF</h3><p>Make a PDF smaller by shrinking its pictures, in three strengths.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 4L8 20M16 4l-1.5 16M4.5 9h15M4 15h15"/></svg></span><h3>Page numbers</h3><p>Number every page, where and how you like.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5h6l-1 7h-4z"/><path d="M4.5 14.5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v2h-15z"/><path d="M5.5 20h13"/></svg></span><h3>Watermark</h3><p>Stamp a text in any language, or your logo, over every page.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><circle cx="9" cy="9.5" r="1.6"/><path d="M20.5 15.5l-4.5-4.5L6 19.5"/></svg></span><h3>Images to PDF</h3><p>JPG, PNG and WebP pictures to one PDF, one per page.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><h3>Protect PDF</h3><p>Lock a PDF with a password and AES-256 encryption.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 7.7-1.5"/></svg></span><h3>Unlock PDF</h3><p>Remove the password from a PDF you know the password of.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5l-7.8 7.8a5 5 0 0 1-7.1-7.1l8.2-8.2a3.3 3.3 0 0 1 4.7 4.7l-8.1 8.2a1.7 1.7 0 0 1-2.4-2.4l7.4-7.4"/></svg></span><h3>Files on this page</h3><p>Find the PDFs and pictures in a web page, download them all or join them in one PDF.</p></article></div>
+  <div class="tools-shot"><img class="shot shot-tools" src="assets/en/tools.webp" width="1280" height="800" alt="Merging three PDFs in the PDF tools, with the result next to the list of files" loading="lazy" decoding="async"><p>Just saved a page? “Edit this PDF” opens it straight in the tools.</p></div>
+</div></section>
+
+<section id="privacy"><div class="wrap">
+  <div class="section-head"><h2>Private by design</h2><p>Your pages and PDFs are yours. The extension has no account, no analytics and no servers.</p></div>
+  <div class="grid"><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg></span><h3>Stays on your computer</h3><p>Pages, PDFs and the files you open in the tools are never uploaded anywhere.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></svg></span><h3>No tracking</h3><p>No account, no analytics, no ads and no remote code. Nothing is sold or shared.</p></article><article class="card"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4" width="17" height="4.5" rx="1.2"/><path d="M5 8.5v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-10M10 12.5h4"/></svg></span><h3>Your settings, your browser</h3><p>Your settings and the list of saved PDFs stay in this browser profile, and you can clear them at any time.</p></article></div>
+  <p class="more"><a href="privacy/">Read the privacy policy →</a></p>
+</div></section>
+
+<section id="faq" class="faq"><div class="wrap">
+  <div class="section-head"><h2>Questions</h2></div>
+  <details><summary>Is it free?</summary><p>Yes. It’s free, with no account and no ads.</p></details>
+  <details><summary>How is it different from Chrome’s own “Save as PDF”?</summary><p>Chrome’s print dialog keeps the ads, cookie banners and sticky bars, often misses pictures that load as you scroll and cuts off boxes with their own scroll bar. PDF My Page cleans the page first, loads every picture and unrolls what’s hidden. It can also save the full page as one long PDF or just the part you pick, and it adds bookmarks, file names and PDF tools.</p></details>
+  <details><summary>Why does Chrome say the extension “started debugging this browser”?</summary><p>That bar is how Chrome lets extensions use its own PDF printer, the one that keeps text and links real. It is used only on the tab you save, only while the PDF is made, and the bar goes away by itself.</p></details>
+  <details><summary>Are my pages or PDFs uploaded?</summary><p>No. Everything is done on your computer: Chrome itself makes the PDFs, and the PDF tools work in your browser, even offline. There is no server.</p></details>
+  <details><summary>Can I select and copy the text in the PDF?</summary><p>Yes. Text stays real text you can select, search and copy, links keep working and graphics stay sharp at any zoom.</p></details>
+  <details><summary>Can I save a whole web page as one long PDF?</summary><p>Yes. Choose “One long page” and the full page goes into a single PDF page with no page breaks, as wide as a laptop, tablet or phone screen.</p></details>
+  <details><summary>Which pages can’t be saved?</summary><p>Chrome keeps every extension out of its own pages (settings, new tab, other extensions) and out of the Chrome Web Store. To save files opened from your computer, turn on “Allow access to file URLs” in the extension’s details.</p></details>
+  <details><summary>Does it work in Microsoft Edge?</summary><p>Yes. Edge can install extensions from the Chrome Web Store, and PDF My Page works there just as in Chrome.</p></details>
+</div></section>
+
+<section class="closing"><div class="wrap"><div class="band">
+  <h2>Keep the web pages that matter</h2>
+  <p>It installs in seconds. One click, one clean PDF.</p>
+  <span class="btn btn-light" aria-disabled="true">Coming soon to the Chrome Web Store</span>
+</div></div></section>
 </main>
+<footer class="foot"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="24" height="24"><span>PDF My Page</span></a>
+  <a href="privacy/">Privacy policy</a>
+  <a href="mailto:estezc@gmail.com">Contact</a>
+  <a href="es/" hreflang="es" lang="es">Español</a>
+  <small>© 2026 PDF My Page. Chrome is a trademark of Google LLC. PDF My Page is not affiliated with Google.</small>
+</div></footer>
 </body>
 </html>

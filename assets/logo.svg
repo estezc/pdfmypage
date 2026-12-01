@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="pmp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a5c"/>
+      <stop offset=".55" stop-color="#e5432f"/>
+      <stop offset="1" stop-color="#b3281a"/>
+    </linearGradient>
+    <radialGradient id="pmp-hl" cx=".25" cy=".1" r=".9">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#pmp-bg)"/>
+  <rect width="128" height="128" rx="30" fill="url(#pmp-hl)"/>
+  <path d="M42 22h32l24 24v54a8 8 0 0 1-8 8H42a8 8 0 0 1-8-8V30a8 8 0 0 1 8-8z" fill="#fff"/>
+  <path d="M74 22v17a7 7 0 0 0 7 7h17z" fill="#ffc9bb"/>
+  <g fill="none" stroke="#d93a26" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 52v30"/>
+    <path d="M53 70l13 13 13-13"/>
+    <path d="M50 95h32"/>
+  </g>
+</svg>
